@@ -10,7 +10,7 @@ title: Seungkyu Lee
 
 <p>My research focuses on <strong>efficient language models and adaptive AI agents</strong>. I study how agents can understand user intent, use tools, and adapt to individual preferences and context. I also investigate efficient reasoning, model compression, and small language models, with an emphasis on preserving reasoning capabilities under limited computational resources.</p>
 
-<p>My current work examines how low-bit quantization affects token decisions and internal key–value (KV) states during reasoning. Through this work, I aim to better understand how to preserve reasoning capabilities while reducing the computational cost of language models.</p>
+<p>My current work examines how low-bit quantization affects token decisions and internal key–value (KV) states during reasoning. I aim to uncover the underlying mechanisms of quantization-induced degradation and leverage these insights to develop more effective compression and inference methods.</p>
 
 <p>For more details, please refer to my <a href="assets/CV_Seungkyu_Lee.pdf" target="_blank" rel="noopener noreferrer"><strong><u>CV</u></strong></a>.</p>
 
