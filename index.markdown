@@ -8,7 +8,9 @@ title: Seungkyu Lee
 
 <p>I'm a Ph.D. student in Computer Science and Engineering at Penn State University, advised by Prof. <a href="https://www.wenpengyin.org/home" style="text-decoration: underline;" target="_blank" rel="noopener noreferrer">Wenpeng Yin</a>.</p>
 
-<p>My research interests include <strong>how language models can understand user intent clearly, reason with minimal overhead, and act adaptively in ambiguous situations.</strong> My goal is to develop AI systems that combine efficient reasoning with personalized behavior, enabling accurate and cost-effective collaboration with humans.</p>
+<p>My research focuses on <strong>efficient language models and adaptive AI agents</strong>. I study how agents can understand user intent, use tools, and adapt to individual preferences and context. I also investigate efficient reasoning, model compression, and small language models, with an emphasis on preserving reasoning capabilities under limited computational resources.</p>
+
+<p>My current work examines how low-bit quantization affects token decisions and internal key–value (KV) states during reasoning. Through this work, I aim to better understand how to preserve reasoning capabilities while reducing the computational cost of language models.</p>
 
 <p>For more details, please refer to my <a href="assets/CV_Seungkyu_Lee.pdf" target="_blank" rel="noopener noreferrer"><strong><u>CV</u></strong></a>.</p>
 
@@ -62,6 +64,8 @@ title: Seungkyu Lee
 
 <h2>Research Experience</h2>
 
+<h3><strong>Ph.D. Researcher</strong><span class="experience-subline-inline"> @ AI4Research Lab | Advisor: <a href="https://www.wenpengyin.org/home" style="text-decoration: underline;" target="_blank" rel="noopener noreferrer">Wenpeng Yin</a></span> <span class="date">Aug. 2026 - Present</span></h3>
+
 <h3><strong>Undergrad. Researcher</strong><span class="experience-subline-inline"> @ Human-Oriented Language Intelligence Lab | Advisor: <a href="https://yohanjo.github.io/" style="text-decoration: underline;" target="_blank" rel="noopener noreferrer">Yohan Jo</a></span> <span class="date">Aug. 2024 - Jan. 2026</span></h3>
 
 <h3><strong>Research Assistant</strong><span class="experience-subline-inline"> @ SNU Big Data AI Center | Advisor: <a href="https://scholar.google.com/citations?user=dEdyEc0AAAAJ&hl=ko" style="text-decoration: underline;" target="_blank" rel="noopener noreferrer">Sungzoon Cho</a></span> <span class="date">Jul. 2021 - Aug. 2021</span></h3>
@@ -77,7 +81,7 @@ title: Seungkyu Lee
 </div>
 
 <hr>
-<p><em>Last updated: Oct. 2026</em></p>
+<p><em>Last updated: Dec. 2026</em></p>
 
 <style>
 div[class$="-section"] {
