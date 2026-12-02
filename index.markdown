@@ -25,7 +25,7 @@ title: Seungkyu Lee
    <em><u>Seungkyu Lee</u>, Nalim Kim, Yohan Jo</em><br>
    <i>[TACL] Transactions of the Association for Computational Linguistics, 2026 (Oral Presentation @ ACL 2026)</i> <br></li>
 <li><strong>ThinkBrake: Efficient Reasoning via Log-Probability Margin Guided Decoding</strong> <a href="https://aclanthology.org/2026.findings-acl.1095/" class="arxiv-badge" target="_blank" rel="noopener noreferrer">PDF</a><br>
-   <em>Minjae Oh<sup>*</sup>, Sangjun Song<sup>*</sup>, <u>Seungkyu Lee</u>, Sungmin Jo, Yohan Jo</em><br>
+   <em>Sangjun Song<sup>*</sup>, Minjae Oh<sup>*</sup>, <u>Seungkyu Lee</u>, Sungmin Jo, Yohan Jo</em><br>
    <i>[ACL-Findings] Findings of the Association for Computational Linguistics, 2026</i><br></li>
 </ol>
 
